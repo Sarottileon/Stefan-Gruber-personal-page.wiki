@@ -1,0 +1,1 @@
+![Foto Stefan Gruber](<picture>  <img alt="Stefan https://www.facebook.com/photo.php?fbid=9574548015953401&set=pb.100001948931051.-2207520000.&type=3)    )Welcome to the Stefan-Gruber-personal-page wiki!
