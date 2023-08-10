@@ -1,0 +1,1 @@
+![Stefan Gruber Bewerbungsfoto](https://scontent-muc2-1.xx.fbcdn.net/v/t39.30808-6/360125873_9574548005953402_4657217915469658954_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=09cbfe&_nc_ohc=EnS-ez1vBq4AX8Hw5tr&_nc_ht=scontent-muc2-1.xx&oh=00_AfABzSwQxjEKnooaCwHx6UBKu_bAzBCV9O8wfIEjtJ54yA&oe=64DA9C96)
