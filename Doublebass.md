@@ -1,1 +1,0 @@
-![Kontrabass](https://scontent-muc2-1.xx.fbcdn.net/v/t1.18169-9/397842_227964310611865_875976900_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=cdbe9c&_nc_ohc=_pJu9xWf9uEAX8AsF7Y&_nc_oc=AQnCKmotNJcUYDIRZ5kZmdNrxpW54rki6eTtVt2MlV-v8_vajQt9rEp9UGMIwxWHHWM07ETNGtoN4UTTzzHLKdg7&_nc_ht=scontent-muc2-1.xx&oh=00_AfB-NUH3kGCSCAJF-iaXJKRNg79Nx4z-6QPFqKh4QaqBQg&oe=64FC1209)
